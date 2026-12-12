@@ -7,3 +7,25 @@ Demo audio, demo MIDI files, music, fonts and images under assets/ remain the
 property of their respective authors and are included only as demonstration
 material. Do not redistribute them separately from the project without the
 permission of their respective rights holders.
+
+────────────────────────────────────────────────────────
+第三方分支（Fork）补充说明
+────────────────────────────────────────────────────────
+本发布物为 NEON//SCOPE 的第三方分支。
+
+  显示名称：NEON//SCOPE
+  版本串：  V0.1.4_AndroidPort_03
+  基于：    Tatsukini/Tatsukini-NEON-SCOPE-Audio-Visualization
+            稳定版 V0.1.4（commit a718266）
+  许可：    GPL-3.0-or-later（未改动，随附于 LICENSE）
+
+相对上游的改动（详见 FORK.json 与 README.md）：
+  1. 新增安卓原生壳（WebView + WebViewAssetLoader），前端资产内嵌 APK
+  2. 重写移动端触屏交互界面（Bottom Sheet / Dock / 手势）
+  3. 新增三套界面主题（NEON / MD3 / 类FL）
+  4. 视频导出新增 WebCodecs H.264/AAC + mp4-muxer 的 MP4 管线
+  5. 导出视频保存至内部存储 NEOMVideo 目录
+  6. 移动端性能调优（FFT 默认 1024、性能渲染架构、后台暂停渲染）
+
+上游的 LICENSE 与本 NOTICE 原样保留；assets/ 下示例素材仍归
+各自作者所有（见上方原始 NOTICE 内容），不适用 GPL。

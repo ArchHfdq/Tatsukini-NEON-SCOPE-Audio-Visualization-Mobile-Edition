@@ -1,0 +1,20 @@
+{
+  "forkId": "AndroidPort",
+  "displayName": "NEON//SCOPE",
+  "versionString": "V0.1.4_AndroidPort_03",
+  "upstream": "Tatsukini/Tatsukini-NEON-SCOPE-Audio-Visualization",
+  "upstreamVersion": "V0.1.4",
+  "upstreamCommit": "a718266ec1b07244ea23f43e4d236ce4cb6b5870",
+  "forkRepo": "https://github.com/yourname/neonscope-android-port",
+  "author": "yourname",
+  "contact": "your-email@example.com",
+  "license": "GPL-3.0-or-later",
+  "changes": [
+    "新增安卓原生壳（Kotlin/Java WebView + WebViewAssetLoader），前端资产零改动内嵌 APK",
+    "重写移动端触屏交互界面（Bottom Sheet 面板、Dock 播放条、长按/拖动手势）",
+    "新增三套界面主题（NEON / MD3 / 类FL），主题同时作用于界面与舞台",
+    "视频导出新增 WebCodecs H.264/AAC 硬编码 + mp4-muxer 封装的 MP4 管线（不依赖 FFmpeg）",
+    "导出视频保存至内部存储 NEOMVideo 目录（需所有文件访问权限）",
+    "移动端性能调优：FFT 默认 1024、背景性能架构渲染、切后台暂停渲染循环"
+  ]
+}
